@@ -1,78 +1,77 @@
 {
-  "updatedAtLabel": "29 nov 2026, 18:21 hora de París (revisión semanal del domingo)",
-  "followersNote": "282 al 29 nov, 18:21. Antes: 281 del 26 al 28 nov, 278 el 25 nov, 270 el 24 nov, 267 el 22 nov, 267 el 15 nov y 258 en la semana 1. Cuentas que sigue: 56 hoy (57 el 25 nov, 11 el 21–22 nov).",
-  "howToRead": "Solo cuentan los posts desde el 29 oct 2026. Un formato se juzga a partir de 6 publicaciones y un pilar a partir de 4 semanas. Las horas están en hora de París. Instagram tarda unos 2 días en entregar follows. Los textos de esta página salen de data/analysis.json y se actualizan a mano cada domingo. Un guión significa que el dato no está, no que sea cero. Posts con menos de 7 días: cifras de la lectura del 29 nov, aún no definitivas. Follows y % de no seguidores por post: lectura de Insights web del 29 nov, 17:35 (posts del 22 al 26 nov) y del 22 nov (posts anteriores).",
+  "updatedAtLabel": "6 dic 2026, 18:15 hora de París (revisión semanal del domingo + revisión mensual)",
+  "followersNote": "288 al 6 dic, 18:15 (+7 desde los 281 de la lectura del 29 nov, 18:21). Antes: 282 el 29 nov (recuento de la revisión), 278 el 25 nov, 270 el 24 nov, 267 el 22 nov y 258 en la semana 1. Cuentas que sigue: 60 hoy (56 el 29 nov).",
+  "howToRead": "Solo cuentan los posts desde el 29 oct 2026. Un formato se juzga a partir de 6 publicaciones y un pilar a partir de 4 semanas. Las horas están en hora de París. Instagram tarda unos 2 días en entregar follows. Los textos de esta página salen de data/analysis.json y se actualizan a mano cada domingo. Un guión significa que el dato no está, no que sea cero. Posts con menos de 7 días (1 al 3 dic): cifras de la lectura del 6 dic, aún no definitivas. Follows y % de no seguidores por post: lectura de Insights web del 29 nov, 17:35 (posts del 22 al 26 nov) y del 22 nov (posts anteriores); esta semana no hubo lectura, así que los posts del 1 al 3 dic no tienen ese dato.",
   "trialExplainer": "La API no tiene un campo is_trial ni trial_params de lectura (esos solo existen al publicar). El campo documentado es is_shared_to_feed: true si el Reel puede salir en el Feed y en la pestaña Reels; false si solo puede salir en Reels, no en el grid. El trial del martes 3 nov, 18:20, confirmado en Notion, hoy tiene is_shared_to_feed=true porque se compartió al grid; la API ya no lo señala como trial. El del sábado 7 nov, 21:10, también nació fuera del grid (sigue así en los snapshots del 21 al 25 nov) y pasó a is_shared_to_feed=true entre el 25 y el 26 nov. Ese «fue trial» vive en este archivo, no se deduce solo.",
-  "bestCaption": "Los tres Reels con más visualizaciones entre los que tienen 7 días o más. Los tres están en el grid y están entre los de mejor retención a 3 segundos. Los trials del 24 y 26 nov tienen menos de 7 días: van en la mención.",
-  "worstCaption": "Los tres con menos visualizaciones entre los que tienen 7 días o más. Los tres siguen fuera del grid y tienen 0 guardados, 0 compartidos y 0 follows. El del domingo 22 nov ya cumple 7 días y entra aquí.",
+  "bestCaption": "Los tres Reels con más visualizaciones entre los que tienen 7 días o más. Los tres superan el 60 % de retención a 3 segundos. El Reel del grid del 1 dic tiene menos de 7 días: va en la mención.",
+  "worstCaption": "Los tres con menos visualizaciones entre los que tienen 7 días o más. Los tres están fuera del grid y tienen 0 guardados, 0 compartidos y 0 follows.",
   "best": [
     {
       "mediaId": "18116247323116095",
-      "why": "Por qué funcionó: sigue siendo el Reel con más visualizaciones (2.130), más guardados (8, 3,8 / 1.000) y la mejor retención a 3 s (71,0 %) del relanzamiento. Martes 3 nov, 18:20. Nació como trial y hoy está en el grid. 2 follows con 96,7 % de no seguidores (1,0 / 1.000, Insights 22 nov). Ya está asentado: +21 visualizaciones en la última semana."
+      "why": "Por qué funcionó: sigue siendo el Reel con más visualizaciones (2.143), más guardados (8, 3,7 / 1.000) y la mejor retención a 3 s (70,8 %) del relanzamiento. Martes 3 nov, 18:20. Nació como trial y hoy está en el grid. 2 follows con 96,7 % de no seguidores (Insights 22 nov). Asentado: +13 visualizaciones en la última semana."
     },
     {
-      "mediaId": "18062028770555516",
-      "why": "Por qué funcionó: 1.716 visualizaciones y 64,6 % de retención. Domingo 15 nov, 10:35, el único post de mañana, en el grid. Lo que no hizo: 0 follows con 98,7 % de no seguidores (Insights 22 nov). Un solo caso de mañana no cierra el test de horario."
+      "mediaId": "17920183695265628",
+      "why": "Por qué funcionó: 1.843 visualizaciones y 70,4 % de retención, la segunda mejor. Jueves 26 nov, 18:30, trial fuera del grid, gancho de «teoría» (Winnicott). 5 guardados (2,7 / 1.000). Lo que no hizo: 0 compartidos y 0 follows con 100 % de no seguidores (Insights 29 nov). Ya asentado (+5 en la semana)."
     },
     {
-      "mediaId": "18116426798115874",
-      "why": "Por qué funcionó: 1.616 visualizaciones, 61,9 % de retención y 77 likes, el máximo de la cuenta. Jueves 5 nov, 18:25, en el grid. 2 compartidos (1,2 / 1.000) y 5 guardados (3,1 / 1.000). 1 follow, 97,7 % no seguidores (Insights 22 nov)."
+      "mediaId": "17959284603284028",
+      "why": "Por qué funcionó: 1.799 visualizaciones y 62,8 % de retención. Jueves 26 nov, 17:55, trial fuera del grid, gancho de «teoría» (flow). 2 guardados, 0 compartidos, 1 follow (0,6 / 1.000 visualizaciones de no seguidores, Insights 29 nov). No sumó nada en la última semana."
     }
   ],
   "worst": [
     {
       "mediaId": "17912857866309118",
-      "why": "Por qué no llegó: 111 visualizaciones y 38,2 % de retención, el mínimo del relanzamiento. Jueves 12 nov, 18:35, fuera del grid. 0 guardados, 0 compartidos, 0 follows (100 % no seguidores, Insights 22 nov). Sin cambios en dos semanas."
+      "why": "Por qué no llegó: 111 visualizaciones y 38,2 % de retención, el mínimo del relanzamiento. Jueves 12 nov, 18:35, fuera del grid, segundo post del día. 0 guardados, 0 compartidos, 0 follows (100 % no seguidores, Insights 22 nov)."
     },
     {
       "mediaId": "18104894045390602",
-      "why": "Por qué no llegó: 141 visualizaciones y 28,8 % de retención (71,2 % de skip), ya con 7 días. Domingo 22 nov, 14:35, fuera del grid, el primer post de tarde. 0 guardados, 0 compartidos, 0 follows, 93,4 % no seguidores (Insights 29 nov). La retención baja frenó la distribución."
+      "why": "Por qué no llegó: 141 visualizaciones y 28,8 % de retención (71,2 % de skip). Domingo 22 nov, 14:35, fuera del grid. 0 guardados, 0 compartidos, 0 follows, 93,4 % no seguidores (Insights 29 nov). La retención baja frenó la distribución."
     },
     {
       "mediaId": "17964385719208363",
-      "why": "Por qué no llegó: 159 visualizaciones, 0 likes, 0 guardados y 0 compartidos. Domingo 8 nov, 18:35, fuera del grid. Retención 46,9 %. 0 follows, 100 % no seguidores (Insights 22 nov)."
+      "why": "Por qué no llegó: 159 visualizaciones, 0 likes, 0 guardados y 0 compartidos. Domingo 8 nov, 18:35, fuera del grid, primero de dos posts ese día. Retención 46,9 %. 0 follows, 100 % no seguidores (Insights 22 nov)."
     }
   ],
-  "bestMention": "Mención (menos de 7 días, lectura del 29 nov): el trial de La Trouvaille (martes 24 nov, 18:55, fuera del grid) tiene las mejores tasas de todo el relanzamiento: 321 visualizaciones, 9 guardados (28,0 / 1.000), 4 compartidos (12,5 / 1.000) y 2 follows (6,3 / 1.000 visualizaciones de no seguidores, 99,4 % no seguidores), aunque su retención es baja (38,2 %). Es un solo post: dato fuerte, no regla. Por alcance, el de Winnicott (jueves 26 nov, 18:30) lleva 1.838 visualizaciones, 70,4 % de retención y 6 guardados (3,3 / 1.000), pero 0 compartidos y 0 follows. El de flow (jueves 26 nov, 17:55): 1.799 visualizaciones, 62,8 %, 2 guardados, 0 compartidos, 1 follow.",
-  "worstMention": "Carruseles: el del martes 24 nov, 18:35 (5 días) tiene 267 visualizaciones, 110 de alcance, 9 compartidos (33,7 / 1.000), 0 guardados, 15 likes, 8 comentarios y 0 follows; solo 15 % de no seguidores (Insights 29 nov), así que lo vieron sobre todo seguidores. El del 1 nov se queda en 287 visualizaciones y 6,3 % de no seguidores. Con n = 2 no hay veredicto de formato.",
+  "bestMention": "Mención (menos de 7 días, lectura del 6 dic): el Reel del grid del martes 1 dic, 18:05 (bálsamo labial XXL) es el mejor post de la semana: 1.669 visualizaciones, 64,2 % de retención, 6,9 s de media, 10 compartidos (6,0 / 1.000), 5 guardados (3,0 / 1.000) y 5 comentarios. Trajo 10 de los 11 compartidos de la semana. Ese día la cuenta sumó 4 follows, pero sin la lectura de Insights no se sabe cuántos vienen de este Reel. El trial de safe place (miércoles 2 dic, 18:15) lleva 949 visualizaciones y 67,0 % de retención, pero 0 guardados y 0 compartidos.",
+  "worstMention": "El trial de Marché Dauphine (jueves 3 dic, 18:25) se quedó en 159 visualizaciones: el 76,3 % lo pasó antes de 3 segundos (23,7 % de retención), 1 guardado, 0 compartidos. El carrusel de flores de crochet del mismo día (18:10) tiene 230 visualizaciones, 100 de alcance, 1 guardado, 1 compartido y 6 comentarios: lo vieron sobre todo seguidores. Carruseles: 3 desde el relanzamiento (el del 1 nov ya no sale en la API), así que no hay veredicto de formato.",
   "scheduleIntro": "Horas en París. Mañana es 06:00–11:59, tarde 12:00–17:59, noche 18:00–21:59 y noche tardía 22:00–05:59. Las tablas de abajo se calculan con las publicaciones de esta lectura. Los párrafos son la nota de esta pasada.",
   "scheduleNotes": [
-    "Sigue sin haber ningún post en lunes, miércoles ni viernes, así que el horario inicial (lun / mie / vie hacia las 10:00) no se ha podido comparar. Van 20 posts desde el 29 oct.",
-    "16 de 20 posts salieron de noche (18:00–21:59). Solo uno de mañana (domingo 15 nov, 10:35: 1.716 visualizaciones, 64,6 %, 0 follows). Dos de tarde: el del 22 nov, 14:35 (141, 28,8 %) y el de flow del 26 nov, 17:55 (1.799, 62,8 %). n demasiado pequeño para elegir hora.",
-    "Retención y alcance van juntos: los 6 Reels con 60 % o más de retención a 3 s tienen entre 1.314 y 2.130 visualizaciones; de los 12 por debajo del 60 %, solo el charm del 17 nov (48,0 %, 1.584) pasa de 610. Es el patrón más claro de los 18 Reels, no una prueba de causa.",
-    "Dos Reels el mismo día (8, 12, 17, 19 y 26 nov, todos trials): primero 159, 111, 1.584, 209 y 1.799; segundo 346, 173, 213, 267 y 1.838. Los días con un solo Reel son casi todos del grid, así que la comparación está mezclada con grid frente a trial. Sin base para una regla."
+    "Revisión mensual (29 oct al 6 dic, 21 Reels): sigue sin haber ningún post en lunes ni viernes, y ninguno a las 10:00, así que el horario inicial (lun / mie / vie hacia las 10:00) no se ha probado.",
+    "Los Reels del martes tienen una mediana de 1.453 visualizaciones (n = 6) y los del jueves 267 (n = 9). Los de 17:00 a 18:59 tienen una mediana de 1.290 (n = 10) y los de las 19:00 o más tarde, 267 (n = 9). Las dos comparaciones están mezcladas: los jueves y las horas más tardías son casi siempre el segundo Reel de un día con dos posts y Reels con menos retención. No es una prueba; seguimos con la tarde-noche como práctica actual.",
+    "Uno frente a dos el mismo día: los Reels solos en su día tienen una mediana de 1.322 visualizaciones (n = 9) y los de días con dos posts, 240 (n = 12). Pero flow y Winnicott, publicados el mismo día, llegaron a ~1.800 cada uno con más de 60 % de retención: la retención explica casi toda la diferencia. Tendencia, no regla.",
+    "Retención y alcance van juntos: 7 de los 8 Reels con 60 % o más de retención a 3 s pasan de 1.300 visualizaciones (el octavo, safe place, lleva 949 con 4 días). De los 13 por debajo del 60 %, solo el charm del 17 nov (48,0 %, 1.584) pasa de 611. Es el patrón más claro del relanzamiento, no una prueba de causa."
   ],
   "followsCaption": "Solo los días con movimiento. FOLLOWER = follows, NON_FOLLOWER = unfollows. Instagram no da los nombres.",
   "followsNotes": [
-    "Del 23 al 28 nov la API registra 14 follows (2, 3, 8, 1, 0 y 0) y 0 unfollows. El 29 nov aún no está (unos 2 días de retraso). El recuento pasó de 267 (22 nov) a 282 (29 nov): +15.",
-    "Hacia el 24–25 nov Daniela siguió unas 46 cuentas de su nicho (seguía 11; hoy 56). Las visitas al perfil subieron a 87 en la semana (12 la anterior). De los 14 follows, Insights solo atribuye 3 a los posts de la semana (La Trouvaille 2, flow 1). Lo más probable es que la mayoría sean follow-backs, pero la API no permite separarlos. Por ahora se quedan: 0 unfollows del 23 al 28 nov y el recuento sigue subiendo (282)."
+    "Del 30 nov al 5 dic la API registra 7 follows (0, 4, 0, 1, 1 y 1) y 0 unfollows. El 6 dic aún no está (unos 2 días de retraso). El 29 nov se completó con 1 follow y 1 unfollow, así que la semana 5 cierra en 15 follows y 1 unfollow.",
+    "Recuento: 288 hoy, +7 en la semana. Los follow-backs de la oleada del 24–25 nov se están quedando (solo 2 unfollows en 30 días). El 1 dic, día del Reel del grid, fue el día con más follows de la semana (4)."
   ],
   "learnings": [
-    "Semana 5 (23 a 29 nov, API hasta el 29 nov 18:25): 4.408 visualizaciones (89,8 % de no seguidores), 2.925 de alcance, 14 compartidos (3,2 / 1.000; semana 4: 0,7), 17 guardados (3,9 / 1.000; semana 4: 2,5), 110 interacciones, 87 visitas al perfil y 14 follows (3,5 / 1.000 visualizaciones de no seguidores a nivel de cuenta; semana 4: 0). Es la mejor semana del relanzamiento en las cuatro tasas, pero los follows están inflados por follow-backs.",
-    "Follows por post de los 4 posts de la semana (Insights 29 nov): 3 follows en unas 4.000 visualizaciones de no seguidores (0,75 / 1.000). Desde el relanzamiento, los 6 Reels del grid suman 6 follows (0,8 / 1.000) y los 13 trials fuera del grid, 3 (0,4 / 1.000). Va a favor del grid, pero con tan pocos follows no es un veredicto.",
-    "Retención media a 3 s de los Reels de la semana: 57,1 % (semana 4: 39,1 %). Los dos trials de «teoría» del 26 nov (flow y Winnicott) suman 3.637 visualizaciones, 66,6 % de retención media, 8 guardados, 0 compartidos y 1 follow. Si abrieron con el gancho «My therapist told me about the X theory», son los posts 1 y 2 de ese formato; hacen falta 6 para juzgarlo.",
-    "Lo que se guarda y se envía es distinto de lo que viaja: La Trouvaille (lugar, «the hunt») y el carrusel del 24 nov tienen las tasas más altas de guardados y compartidos, con poco alcance; los de teoría viajan mucho y casi no se envían. n = 1 por tipo y menos de 7 días: observación.",
-    "El trial del sábado 7 nov, 21:10, que pasó al grid hacia el 26 nov, sigue en 200 visualizaciones (26,8 % de retención). Pasar al grid no rescata un Reel con retención baja.",
-    "Seguidores: 282, +15 en la semana, sin unfollows del 23 al 28 nov. Los follow-backs de la oleada del 24–25 nov se están quedando."
+    "Semana 6 (30 nov a 6 dic, API hasta el 6 dic 18:15): 3.318 visualizaciones (82,5 % de no seguidores), 2.304 de alcance, 11 compartidos (3,3 / 1.000; semana 5: 3,2), 6 guardados (1,8 / 1.000; semana 5: 3,9), 107 interacciones, 36 visitas al perfil y 7 follows (2,6 / 1.000 visualizaciones de no seguidores a nivel de cuenta; semana 5: 3,5). Menos alcance y guardados que la semana 5, compartidos parecidos.",
+    "Retención media a 3 s de los 3 Reels de la semana: 51,6 % (semana 5: 57,1 %). Dos fueron bien (bálsamo labial 64,2 %, safe place 67,0 %) y uno muy mal (Marché Dauphine 23,7 %).",
+    "Revisión mensual, formatos: los 7 Reels del grid tienen una mediana de 1.630 visualizaciones, 1,7 compartidos y 3,0 guardados por 1.000 y 56,1 % de retención media; los 14 trials, 240 visualizaciones, 0,7 compartidos y 2,7 guardados por 1.000 y 46,8 %. Con 7 y 14 posts, el grid gana claramente en alcance y compartidos. Carruseles (3) y el gancho de «teoría» (2 o 3) aún no se pueden juzgar.",
+    "Revisión mensual, pilares: no se pueden juzgar. Solo 2 de los 23 posts tienen el pilar en Notion (los dos Making). Hace falta ponerlo en cada post.",
+    "Gancho de «teoría»: flow y Winnicott (26 nov) y quizá safe place (2 dic, falta confirmar el gancho) suman 4.591 visualizaciones, 66,7 % de retención media, 7 guardados y 0 compartidos. Atrapan pero no se envían. n = 3; hacen falta 6.",
+    "Lo que se envía: esta semana casi todos los compartidos vinieron del Reel del grid (10 de 11). En noviembre, los más enviados fueron el carrusel del 24 nov (9) y La Trouvaille (4). Los Reels de teoría, con mucho alcance, no tienen ninguno."
   ],
   "recommendations": [
-    "My data: los 3 primeros segundos siguen siendo la palanca más clara. Los 6 Reels con 60 % o más de retención llegaron a 1.314–2.130 visualizaciones; de los 12 por debajo, solo uno pasó de 610 (18 Reels).",
-    "My data (pocos follows): mantener al menos un Reel en el grid cada semana. Grid: 6 follows en ~7.200 visualizaciones de no seguidores (0,8 / 1.000); trials: 3 en ~7.100 (0,4 / 1.000). Esta semana no hubo ningún Reel en el grid.",
-    "Opinion: si Instagram ofrece pasar al grid el trial de Winnicott (70,4 % de retención, 1.838 visualizaciones, 6 guardados), es el mejor candidato, como el trial del 3 nov que luego pasó al grid.",
-    "Opinion / test: repetir un Reel de lugar o «hunt» como La Trouvaille para ver si los 28 guardados y 12,5 compartidos por 1.000 se repiten (n = 1, menos de 7 días).",
-    "Best practice (Adam Mosseri; llamada de resultados de Meta del 21 oct, https://www.socialmediatoday.com/news/meta-offers-insights-on-individual-platform-growth/833807/): los envíos por alcance y señales más finas de tiempo de visualización pesan en el ranking de Reels. Encaja con las dos primeras recomendaciones.",
-    "My data: aún no hay datos suficientes para juzgar formatos, pilares (falta el pilar en la mayoría de posts de noviembre), horario (un solo post de mañana) ni uno frente a dos Reels el mismo día. La revisión mensual toca el domingo 6 dic.",
-    "Algoritmo: sin cambio de ranking confirmado esta semana (https://keywordseverywhere.com/news/instagram-algorithm-updates/, revisado el 29 nov). Muse en los DMs (24 nov) solo llega a EE. UU., Canadá, México, Japón y Singapur, no a Francia: nada que hacer (https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/)."
+    "My data: los 3 primeros segundos siguen siendo la palanca más clara. 7 de los 8 Reels con 60 % o más de retención pasan de 1.300 visualizaciones; de los 13 por debajo, solo uno pasa de 611 (21 Reels).",
+    "My data: al menos un Reel en el grid cada semana. Mediana del grid 1.630 visualizaciones (n = 7) frente a 240 de los trials (n = 14), y el único Reel del grid de esta semana fue el mejor post.",
+    "Best practice (Adam Mosseri: los envíos por alcance son una señal clave para llegar a no seguidores; reglas de Studio DVC Reference, 04-performance-log): los Reels de teoría retienen pero tienen 0 compartidos en 3 posts. Probar en el próximo una frase clara de «envíaselo a alguien que…». Muestra pequeña.",
+    "Opinion: para por fin probar el horario, publicar en diciembre un Reel del grid un lunes o viernes hacia las 10:00, con todo lo demás parecido.",
+    "My data: aún no hay datos suficientes para juzgar pilares, carruseles, el gancho de teoría, la hora de publicación ni uno frente a dos Reels el mismo día.",
+    "Algoritmo (2 dic 2026): Instagram deja de recomendar contenido realista hecho con IA que no lleve la etiqueta de IA (a veces todo el perfil); el contenido etiquetado no se penaliza. Solo importa si usas imágenes, vídeo o voz generados con IA; el material real no cambia (https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content)."
   ],
   "gaps": [
-    "La API no da follows por Reel ni el desglose seguidor / no seguidor por post. Se leen a mano en Insights web: 29 nov, 17:35 para los posts del 22 al 26 nov y 22 nov, 17:55 para los anteriores. Solo % de visualizaciones de no seguidores, no del alcance.",
+    "Esta semana no hubo lectura de Insights web (Instagram pidió el código de WhatsApp), así que faltan los follows y el % de no seguidores de los posts del 1 al 3 dic. Los follows de la semana son de la cuenta.",
+    "La API no da follows por Reel ni el desglose seguidor / no seguidor por post. Se leen a mano en Insights web: 29 nov, 17:35 (posts del 22 al 26 nov) y 22 nov, 17:55 (anteriores).",
+    "El carrusel del 1 nov («Orchids don't last») ya no sale en la API: ¿lo archivaste o lo borraste? Sus cifras se quedan en las del 29 nov (287 visualizaciones).",
+    "No sé con qué texto en pantalla abrieron flow, Winnicott y safe place: no está en Notion. Hace falta para medir el gancho «My therapist told me about…» como formato propio.",
     "No existe un campo is_trial de lectura. is_shared_to_feed dice si el Reel está hoy en el grid. El del 3 nov se marca como «fue trial» por Notion y el del 7 nov por los snapshots del 21 al 25 nov.",
-    "No sé con qué texto en pantalla abrieron los trials del 26 nov: no está en Notion. Hace falta para medir el gancho «My therapist told me about…» como formato propio.",
-    "El carrusel no tiene retención a 3 segundos ni skip rate.",
-    "Los follows y unfollows de los dos últimos días tardan unos 2 días (falta el 29 nov). Instagram no da nombres.",
-    "Tiempo medio de visualización raro en dos Reels: sábado 7 nov (161,8 s) y jueves 19 nov, 19:40 (26,8 s), frente a 3–13 s en el resto. Parece un dato raro de la API."
+    "Los carruseles no tienen retención a 3 segundos. Tiempo medio de visualización raro en dos Reels (sábado 7 nov: 160 s; jueves 19 nov, 19:40: 26,8 s), frente a 3–13 s en el resto: parece un fallo de la API."
   ],
-  "gapsClosing": "Revisión semanal del domingo 29 nov. Próxima: domingo 6 dic, con revisión mensual (primer domingo de diciembre).",
+  "gapsClosing": "Revisión semanal y mensual del domingo 6 dic. Próxima: domingo 13 dic.",
   "posts": {
     "17935876485402127": {
       "title": "Orchid reel",
@@ -114,7 +113,7 @@
       "title": "Preserving orchids in resin",
       "wasTrial": true,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del sábado 7 nov, 21:10, sobre preservar orquídeas en resina."
     },
@@ -122,7 +121,7 @@
       "title": "Before you save another tutorial",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del domingo 8 nov, 18:35, invitando a usar una idea guardada."
     },
@@ -130,7 +129,7 @@
       "title": "Try one of these 5 ideas",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del domingo 8 nov, 22:50, cinco ideas para crear."
     },
@@ -146,7 +145,7 @@
       "title": "Uncle Gilberto's orchids",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del jueves 12 nov, 18:35, tutorial de la orquídea del tío Gilberto."
     },
@@ -154,7 +153,7 @@
       "title": "Start again",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del jueves 12 nov, 20:35, manos tejiendo, invitando a empezar de nuevo."
     },
@@ -178,7 +177,7 @@
       "title": "Too meaningful for a drawer",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del martes 17 nov, 20:05, pieza de crochet que no debe quedarse en un cajón."
     },
@@ -186,7 +185,7 @@
       "title": "My biggest revelation",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del jueves 19 nov, 19:07, sobre volver a los días de crear con libertad."
     },
@@ -194,7 +193,7 @@
       "title": "Too meaningful for a drawer",
       "wasTrial": false,
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "22 nov 2026",
       "alt": "Portada del Reel del jueves 19 nov, 19:40, misma pieza de crochet que el del 17 nov."
     },
@@ -227,7 +226,7 @@
       "wasTrial": false,
       "alt": "Portada del Reel del jueves 26 nov, 17:55, sobre el flow de Mihaly Csikszentmihalyi.",
       "follows": 1,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "29 nov 2026"
     },
     "17920183695265628": {
@@ -235,8 +234,28 @@
       "wasTrial": false,
       "alt": "Portada del Reel del jueves 26 nov, 18:30, sobre el potential space de Donald Winnicott.",
       "follows": 0,
-      "nonFollowerPercent": 1.0,
+      "nonFollowerPercent": 1,
       "snapshot": "29 nov 2026"
+    },
+    "18030142715870122": {
+      "title": "XXL lip balm",
+      "wasTrial": false,
+      "alt": "Portada del Reel del martes 1 dic, 18:05, sobre un bálsamo labial XXL maximalista."
+    },
+    "18369229015247213": {
+      "title": "Safe place",
+      "wasTrial": false,
+      "alt": "Portada del Reel del miércoles 2 dic, 18:15, sobre la creatividad como un lugar seguro."
+    },
+    "18101687465673830": {
+      "title": "Crochet flowers",
+      "wasTrial": false,
+      "alt": "Carrusel del jueves 3 dic, 18:10: flores de crochet."
+    },
+    "18114258176186476": {
+      "title": "Marché Dauphine",
+      "wasTrial": false,
+      "alt": "Portada del Reel del jueves 3 dic, 18:25: Marché Dauphine, en Saint-Ouen."
     }
   }
 }
