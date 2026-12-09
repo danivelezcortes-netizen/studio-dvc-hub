@@ -5,6 +5,7 @@ import { Sheet, SheetContent, SheetDescription, SheetTitle } from "@/components/
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { ItemForm, draftFromItem } from "./item-form";
+import { sourceLink } from "@/lib/inspo/links";
 import { formatSavedDay, formatStamp } from "@/lib/inspo/weeks";
 import { PILLAR_LABEL, STATUS_COLOR, TYPE_LABEL, statusInk, type InspoItem, type ItemInput } from "@/lib/inspo/types";
 
@@ -44,6 +45,8 @@ export function DetailSheet({
     setEditing(true);
   }
 
+  const link = item ? sourceLink(item) : "";
+
   return (
     <Sheet
       open={open}
@@ -55,7 +58,7 @@ export function DetailSheet({
         onOpenChange(next);
       }}
     >
-      <SheetContent side="right" className="w-full gap-0 overflow-y-auto border-l border-[#161216] bg-white p-0 sm:max-w-[560px]">
+      <SheetContent side="right" className="gap-0 overflow-y-auto overflow-x-hidden border-l border-[#161216] bg-white p-0 data-[side=right]:w-full! data-[side=right]:sm:max-w-[560px]!">
         {item ? (
           <div>
             <div className="relative bg-[#f4f4f4]">
@@ -68,7 +71,7 @@ export function DetailSheet({
                 </div>
               )}
             </div>
-            <div className="grid gap-5 px-5 py-5">
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-5 px-5 py-5">
               <div>
                 <p className="meta">{TYPE_LABEL[item.type]}</p>
                 <SheetTitle className="hook-title mt-1 text-[2rem] text-[#161216]">{item.title}</SheetTitle>
@@ -83,13 +86,27 @@ export function DetailSheet({
                     {tag}
                   </span>
                 ))}
-                {item.pillar ? <span className="meta bg-[#161216] px-2 py-1 text-white">{PILLAR_LABEL[item.pillar]}</span> : null}
+                {item.pillar ? <span className="meta bg-[#161216] px-2 py-1" style={{ color: "#ffffff" }}>
+                    {PILLAR_LABEL[item.pillar]}
+                  </span> : null}
                 {item.status ? (
                   <span className="meta px-2 py-1" style={{ background: STATUS_COLOR[item.status], color: statusInk(item.status) }}>
                     {item.status}
                   </span>
                 ) : null}
               </div>
+
+              {!editing && link ? (
+                <a
+                  href={link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="meta flex h-12 items-center justify-center bg-[#161216] px-4 no-underline"
+                  style={{ color: "#ffffff" }}
+                >
+                  {link.includes("instagram.com") ? "Ver el original en Instagram" : "Abrir el enlace original"}
+                </a>
+              ) : null}
 
               {editing && draft ? (
                 <ItemForm
@@ -105,14 +122,14 @@ export function DetailSheet({
                 <>
                   <section className="border-l-4 border-[#E7D52B] pl-3">
                     <h3 className="meta">Cómo puede usarlo Studio DVC</h3>
-                    <p className="mt-2 text-[15px] leading-relaxed">{item.howToUse || "Todavía no hay una nota de uso."}</p>
+                    <p className="mt-2 text-[15px] leading-relaxed break-words">{item.howToUse || "Todavía no hay una nota de uso."}</p>
                   </section>
                   <section>
                     <h3 className="meta mb-2">Fuente</h3>
                     <dl className="grid gap-2 border border-[#161216] p-3">
                       <Row label="Cuenta" value={item.account || "—"} />
                       <Row label="Origen" value={item.origin || "—"} />
-                      <Row label="Enlace" value={item.sourceUrl ? item.sourceUrl : "—"} href={item.sourceUrl || undefined} />
+                      <Row label="Enlace" value={link || "—"} href={link || undefined} />
                       <Row label="Imagen original" value={item.imageUrl || "—"} href={item.imageUrl || undefined} />
                       <Row label="Fecha guardada" value={formatSavedDay(item.savedAt)} />
                       <Row label="Añadido por" value={item.addedBy} />
@@ -124,7 +141,7 @@ export function DetailSheet({
                   <section>
                     <h3 className="meta mb-2">Notas</h3>
                     {item.notes.length === 0 ? <p className="text-sm text-[#5c585e]">Sin notas todavía.</p> : null}
-                    <ul className="grid gap-3">
+                    <ul className="grid grid-cols-[minmax(0,1fr)] gap-3">
                       {item.notes.map((entry) => (
                         <li key={entry.id} className="border border-[#161216] p-3">
                           <p className="meta text-[#5c585e]">
@@ -145,7 +162,7 @@ export function DetailSheet({
                             </div>
                           ) : (
                             <>
-                              <p className="mt-2 text-sm leading-relaxed">{entry.text}</p>
+                              <p className="mt-2 text-sm leading-relaxed break-words">{entry.text}</p>
                               <button
                                 type="button"
                                 className="meta mt-2 underline"
@@ -232,7 +249,7 @@ export function DetailSheet({
 
 function Row({ label, value, href }: { label: string; value: string; href?: string }) {
   return (
-    <div className="grid grid-cols-[7.5rem_1fr] gap-2 text-sm">
+    <div className="grid grid-cols-[7.5rem_minmax(0,1fr)] gap-2 text-sm">
       <dt className="meta text-[#5c585e]">{label}</dt>
       <dd className="min-w-0 break-words">
         {href ? (

@@ -1,3 +1,4 @@
+@import "tailwindcss/theme" layer(theme);
 @import "tailwindcss/utilities" layer(utilities);
 @source "../components";
 @source "../app";
@@ -568,7 +569,7 @@ main.flush { padding: 0; }
   position: relative;
   background: var(--bg);
 }
-.inspo .shot > button {
+.inspo .shot > button:not(.heart) {
   display: block;
   width: 100%;
   padding: 0;
@@ -602,8 +603,8 @@ main.flush { padding: 0; }
   top: 8px;
   right: 8px;
   display: grid;
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   place-items: center;
   padding: 0;
   border: 1px solid var(--ink);
